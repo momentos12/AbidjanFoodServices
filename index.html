@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abidjan Food Services: Real Abidjan Taste in Accra</title>
+<meta name="description" content="Attiéké, tilapia, garba, aloco and King Bite wraps, delivered in Accra in 30 to 60 minutes. Open every day, 8am to 10pm. Order on WhatsApp.">
+<meta name="theme-color" content="#F8A41B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abidjan Food Services">
+<meta property="og:description" content="Abidjan. Delivered. Ivorian food in Accra, ordered on WhatsApp.">
+<meta property="og:image" content="https://polite-fudge-abd839.netlify.app/pic3.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F8A41B'/%3E%3Cpath d='M6 21a10 10 0 0 1 20 0zM5 23h22v2.5H5zM14 8.500a2 2 0 1 1 4 0 2 2 0 0 1-4 0z' fill='%2317110B'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Sofia Sans";src:url(fonts/sofia-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Sofia Sans Extra Condensed";src:url(fonts/sofia-sans-extra-condensed.woff2) format("woff2");font-weight:700 900;font-display:swap}
+
+:root{
+  --mango:#F8A41B;
+  --mango-deep:#EC9410;
+  --ink:#17110B;
+  --ink-soft:#4A3F33;
+  --pepper:#B4281B;
+  --white:#fff;
+  --display:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;
+  --body:"Sofia Sans","Trebuchet MS",sans-serif;
+  --gutter:clamp(16px,4vw,40px);
+  --section:clamp(48px,7vw,96px);
+  --header:68px;
+  --out:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header);-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;font:400 17px/1.55 var(--body);color:var(--ink);background:var(--ink);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+ul,dl{padding:0;list-style:none}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:var(--gutter)}
+.display{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:0;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+h2.display{font-size:clamp(2.1rem,6vw,4rem)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 22px;border:0;border-radius:8px;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap;background:var(--ink);color:var(--white);transition:background-color .2s,color .2s,transform .2s var(--out)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none;fill:currentColor}
+.btn-mango{background:var(--mango);color:var(--ink)}
+.btn-line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+@media(hover:hover){
+  .btn:hover{background:#3A2C1D}
+  .btn-mango:hover{background:var(--white)}
+  .btn-line:hover{background:var(--ink);color:var(--white);box-shadow:none}
+}
+
+/* Header */
+.header{position:sticky;top:0;z-index:20;background:var(--mango)}
+.header .wrap{display:flex;align-items:center;gap:clamp(10px,2.4vw,32px);height:var(--header)}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.86}
+.logo svg{width:36px;height:36px}
+.logo b{display:block;font-size:27px;font-weight:900}
+.logo span span{display:block;font-size:16px;font-weight:800;letter-spacing:.025em;margin-top:3px}
+.nav{display:flex;gap:28px;font-weight:600}
+.nav a{text-decoration:none;padding-block:10px}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.lang{display:flex;border-radius:8px;box-shadow:inset 0 0 0 2px var(--ink);overflow:hidden}
+.lang button{border:0;background:none;min-width:42px;height:42px;font-weight:700;font-size:15px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--mango)}
+.lang button:focus-visible{outline-offset:-5px}
+.header .btn{min-height:42px;padding:8px 16px}
+@media(max-width:860px){
+  .header .wrap{height:auto;min-height:var(--header);padding-block:10px;flex-wrap:wrap;row-gap:4px}
+  .nav{display:flex;order:5;width:100%;gap:clamp(16px,5vw,28px);overflow-x:auto;white-space:nowrap;padding:0 0 4px}
+  .nav a{padding-block:7px}
+}
+@media(max-width:520px){
+  .header .wrap{column-gap:10px}
+  .logo b{font-size:23px}
+  .logo span span{font-size:14px}
+  .lang button{min-width:36px;height:38px}
+  .header .btn{min-height:38px;padding:7px 11px;font-size:15px}
+}
+@media(max-width:420px){.logo svg{display:none}.header .btn{padding-inline:13px;font-size:16px}}
+
+/* Hero */
+.hero{background:var(--mango);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:40px;padding-block:48px 64px}
+.hero-copy{min-width:0;max-width:100%}
+.hero h1{font-size:clamp(2.5rem,7vw,5.5rem);line-height:.95;max-width:100%;overflow-wrap:break-word;word-wrap:break-word}
+.hero h1 span{display:block}
+.hero-sub{margin-top:20px;font-size:clamp(18px,1.9vw,24px);font-weight:600;line-height:1.3;max-width:28ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;font-weight:600}
+.status{display:inline-flex;align-items:center;gap:9px}
+.status::before{content:"";width:11px;height:11px;flex:none;border-radius:50%;background:var(--ink)}
+.status[data-open=true]::before{background:#12703A}
+.status[data-open=false]::before{background:var(--pepper)}
+.plate{position:relative;min-width:0}
+.plate>img{width:100%;height:440px;object-fit:cover;border-radius:12px}
+.tag{position:absolute;left:12px;bottom:12px;padding:10px 16px;background:var(--ink);color:var(--white);text-decoration:none;border-radius:8px;font-weight:700}
+.tag b{color:var(--mango);margin-left:8px}
+@media(max-width:760px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:28px 40px}
+  .hero h1{font-size:clamp(2.25rem,12vw,5rem)}
+  .plate>img{height:280px}
+}
+
+.roundel{position:absolute;color:var(--mango-deep);pointer-events:none}
+
+/* Menu cards */
+.menu{background:var(--ink);color:var(--white);padding-block:var(--section)}
+.menu-head p{margin-top:12px;color:#DCD2C6}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.card{display:flex;flex-direction:column;min-width:0;background:var(--white);color:var(--ink);border-radius:12px;overflow:hidden}
+.zoom{display:block;width:100%;padding:0;border:0;background:#E9E0D4;cursor:zoom-in}
+.zoom img,.no-photo{width:100%;height:220px;object-fit:cover}
+.no-photo{display:grid;place-items:center;background:#E9E0D4;color:var(--ink-soft);font-weight:700}
+.card-body{display:flex;flex-direction:column;flex:1;gap:8px;padding:18px}
+.card h3{font-size:1.6rem;line-height:1.05}
+.card p{color:var(--ink-soft)}
+.card .price{margin-top:auto;font-size:1.45rem;font-weight:800;color:var(--pepper)}
+.card .price small{font-size:.75em;margin-left:4px}
+.card .btn{width:100%;white-space:normal;text-align:center}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
+
+/* Gallery and why us */
+.about{background:var(--white);padding-block:var(--section)}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.gallery .zoom{border-radius:12px;overflow:hidden}
+.gallery .zoom img{height:300px}
+.why{margin-top:48px}
+.why ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;margin-top:20px;font-size:20px;font-weight:600}
+@media(max-width:600px){.gallery,.why ul{grid-template-columns:minmax(0,1fr)}.gallery .zoom img{height:220px}}
+
+/* Visit and reviews */
+.visit{position:relative;overflow:hidden;background:var(--mango);padding-block:var(--section)}
+.visit .roundel{max-width:none;width:clamp(560px,70vw,1080px);left:-24vw;bottom:-34vw}
+.visit .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:64px clamp(40px,8vw,128px);align-items:start}
+.visit dl{display:grid;gap:22px;margin-top:36px;font-size:clamp(20px,1.7vw,24px);line-height:1.35}
+.visit dt{font-size:17px;font-weight:400}
+.visit dd{font-weight:700}
+.visit dd a{text-decoration-thickness:2px;text-underline-offset:5px}
+.review{background:var(--ink);color:var(--white);padding:clamp(28px,3.6vw,52px);border-radius:8px}
+.review h2{font-size:clamp(2rem,5vw,3.2rem)}
+.review p{margin:18px 0 26px;font-size:19px;color:#EDE5DB}
+.review .btn{white-space:normal;text-align:center}
+@media(max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.footer{background:var(--ink);color:#DCD2C6;padding-block:36px}
+.footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+
+/* Phone order bar */
+.bar{position:fixed;inset:auto 0 0;z-index:15;display:none;gap:10px;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom));background:var(--ink);visibility:hidden;transform:translateY(100%);transition:transform .35s var(--out),visibility .35s}
+.bar.on{visibility:visible;transform:none}
+.bar .btn-mango{flex:1}
+.bar .btn-line{color:var(--white)}
+@media(max-width:760px){.bar{display:flex}.footer{padding-bottom:112px}}
+/* Desktop-only blue cursor and click ripple */
+#blueCursor{position:fixed;z-index:2147483000;width:12px;height:12px;border-radius:50%;background:#168BFF;pointer-events:none;transform:translate(-50%,-50%);box-shadow:0 0 0 3px rgb(22 139 255/.18);display:none}
+.cursor-wave{position:fixed;z-index:2147482999;width:26px;height:26px;border:2px solid #168BFF;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%) scale(.35);opacity:0}
+.cursor-wave.show{animation:cursorWave .55s ease-out}
+@keyframes cursorWave{to{transform:translate(-50%,-50%) scale(2.2);opacity:0}}
+@media(hover:hover) and (pointer:fine) and (min-width:761px){
+  body.custom-cursor,body.custom-cursor *{cursor:none!important}
+  #blueCursor{display:block}
+}
+@media(hover:none),(pointer:coarse),(max-width:760px){
+  #blueCursor,.cursor-wave{display:none!important}
+}
+/* Dialogs */
+dialog{border:0;padding:0;margin:auto;color:var(--ink)}
+dialog::backdrop{background:rgb(23 17 11/.86)}
+dialog[open]{animation:pop .35s var(--out)}
+@keyframes pop{from{opacity:0;transform:translateY(18px)}}
+.x{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:8px;background:var(--ink);color:var(--white)}
+.x svg{width:18px;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+#zoom{background:none;max-width:94vw;max-height:94dvh;overflow:visible}
+#zoom img{height:auto;max-width:94vw;max-height:calc(94dvh - 64px);width:auto;border-radius:6px}
+.zoom-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;color:var(--white)}
+.zoom-foot p{font-family:var(--display);font-weight:900;font-size:32px;line-height:1;text-transform:uppercase}
+#zoom .x{background:var(--mango);color:var(--ink)}
+#reg{width:min(500px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:10px;background:var(--white);padding:clamp(22px,5vw,36px);overflow:auto}
+.reg-head{display:flex;justify-content:space-between;align-items:start;gap:16px}
+.reg-head h2{font-size:clamp(1.8rem,8vw,2.6rem)}
+#reg p{margin-top:10px}
+.field{margin-top:18px}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field input{width:100%;height:50px;padding:0 14px;border:2px solid #8C8073;border-radius:8px;background:var(--white)}
+.field input::placeholder{color:#6F6459}
+.field input:focus{outline:3px solid var(--mango);outline-offset:0;border-color:var(--ink)}
+.field input[aria-invalid=true]{border-color:var(--pepper)}
+.err{display:block;color:var(--pepper);font-weight:600;font-size:16px}
+.err:not(:empty){margin-top:6px}
+#reg .btn{width:100%;margin-top:24px}
+#reg .fine{font-size:15px;color:var(--ink-soft);margin-top:14px}
+[hidden]{display:none!important}
+
+@media(prefers-reduced-motion:no-preference){
+  .hero h1 span{animation:rise .8s var(--out) backwards}
+  .hero h1 span+span{animation-delay:.08s}
+  .hero-sub,.hero-actions,.facts{animation:rise .8s .2s var(--out) backwards}
+}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+</style>
+</head>
+<body class="custom-cursor">
+<div id="blueCursor" aria-hidden="true"></div>
+
+<!--
+  HOW TO EDIT THIS PAGE
+  English text sits between the tags; the French version is in data-fr="...".
+  WhatsApp buttons: data-wa is the English message, data-wa-fr the French one.
+-->
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></symbol>
+  <symbol id="close" viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15"></path></symbol>
+  <!-- Wax-print roundel: rings of dots, dashes and petals -->
+  <symbol id="wax" viewBox="0 0 800 800">
+    <g fill="none" stroke="currentColor">
+      <circle cx="400" cy="400" r="392" stroke-width="10"></circle>
+      <circle cx="400" cy="400" r="362" stroke-width="22" stroke-linecap="round" pathLength="720" stroke-dasharray="0 10"></circle>
+      <circle cx="400" cy="400" r="334" stroke-width="5"></circle>
+      <circle cx="400" cy="400" r="296" stroke-width="54" pathLength="720" stroke-dasharray="5 5"></circle>
+      <circle cx="400" cy="400" r="258" stroke-width="5"></circle>
+      <circle cx="400" cy="400" r="232" stroke-width="26" stroke-linecap="round" pathLength="720" stroke-dasharray="0 18"></circle>
+      <circle cx="400" cy="400" r="206" stroke-width="10"></circle>
+      <circle cx="400" cy="400" r="164" stroke-width="58" stroke-linecap="round" pathLength="720" stroke-dasharray="0 48"></circle>
+      <circle cx="400" cy="400" r="118" stroke-width="8"></circle>
+      <circle cx="400" cy="400" r="90" stroke-width="16" stroke-linecap="round" pathLength="720" stroke-dasharray="0 30"></circle>
+    </g>
+    <circle cx="400" cy="400" r="62" fill="currentColor"></circle>
+  </symbol>
+</svg>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Abidjan Food Services">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 21a12 12 0 0 1 24 0zM2 23.500h28v3H2zM13.500 6.500a2.500 2.500 0 1 1 5 0 2.500 2.500 0 0 1-5 0z"></path></svg>
+      <span><b>Abidjan</b><span>Food Services</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#menu" data-fr="Menu" data-en="Menu">Menu</a>
+      <a href="#visit" data-fr="Nous trouver" data-en="Find us">Find us</a>
+      <a href="#review" data-fr="Avis" data-en="Reviews">Reviews</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Langue">
+      <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false" aria-label="Français">FR</button>
+    </div>
+    <button class="btn" type="button" data-register="" data-fr="S'inscrire" data-en="Register">Register</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 class="display"><span>Abidjan.</span> <span data-fr="Livré." data-en="Delivered.">Delivered.</span></h1>
+        <p class="hero-sub" data-fr="Le vrai goût d'Abidjan à Accra. Frais, propre, délicieux." data-en="The real taste of Abidjan, in Accra. Fresh, clean, delicious.">The real taste of Abidjan, in Accra. Fresh, clean, delicious.</p>
+        <div class="hero-actions" id="heroActions">
+          <a class="btn" data-wa="Hello Abidjan Food Services! I want to order" data-wa-fr="Bonjour Abidjan Food Services ! Je voudrais commander" href="https://wa.me/233261558351?text=Hello%20Abidjan%20Food%20Services!%20I%20want%20to%20order"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp" data-en="Order on WhatsApp">Order on WhatsApp</span></a>
+          <a class="btn btn-line" href="#menu" data-fr="Voir le menu" data-en="See the menu">See the menu</a>
+        </div>
+        <ul class="facts">
+          <li><span class="status" id="status" data-fr="Ouvert tous les jours, 8h à 22h" data-en="Open every day, 8am to 10pm" data-open="false">Closed now, opens at 8am</span></li>
+          <li data-fr="Livraison à Accra en 30 à 60 min" data-en="Delivery in Accra in 30 to 60 mins">Delivery in Accra in 30 to 60 mins</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <img src="pic3.jpg" alt="Grilled tilapia with attiéké" data-fr-alt="Tilapia grillé et attiéké" fetchpriority="high">
+        <a class="tag" href="#tilapia">Tilapia attiéké<b>70 GHC</b></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="menu-head">
+        <h2 class="display" data-fr="Notre menu">Our menu</h2>
+        <p data-fr="Touchez une photo pour l'agrandir.">Tap any photo to make it bigger.</p>
+      </div>
+      <div class="cards">
+        <article class="card" id="tilapia">
+          <button class="zoom" type="button" data-name="Tilapia attiéké"><img src="pic3.jpg" alt="Tilapia attiéké" data-fr-alt="Tilapia attiéké"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="Tilapia attiéké">Tilapia attiéké</h3>
+            <p data-fr="Tilapia grillé, attiéké, salade et sauce piment.">Grilled tilapia, attiéké, salad and pepper sauce.</p>
+            <div class="price">70<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want Tilapia Attieke" data-wa-fr="Bonjour, je voudrais un Tilapia Attiéké" href="https://wa.me/233261558351?text=I%20want%20Tilapia%20Attieke"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <button class="zoom" type="button" data-name="Attiéké poisson frit"><img src="attieke-poisson.jpg" alt="Attiéké poisson frit" data-fr-alt="Attiéké poisson frit"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="Attiéké poisson frit">Attiéké poisson frit</h3>
+            <p data-fr="Attiéké, poisson frit et salade.">Attiéké, fried fish and salad.</p>
+            <div class="price">65<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want Attieke Poisson Frit" data-wa-fr="Bonjour, je voudrais un Attiéké Poisson Frit" href="https://wa.me/233261558351?text=I%20want%20Attieke%20Poisson%20Frit"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <button class="zoom" type="button" data-name="Attiéké poulet"><img src="attieke-poulet.jpg" alt="Attiéké poulet" data-fr-alt="Attiéké poulet"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="Attiéké poulet">Attiéké poulet</h3>
+            <p data-fr="Attiéké au poulet.">Attiéké with chicken.</p>
+            <div class="price" data-fr="Prix sur WhatsApp">Price on WhatsApp</div>
+            <a class="btn btn-mango" data-wa="I want Attieke Poulet. What is the price?" data-wa-fr="Bonjour, je voudrais un Attiéké Poulet. Quel est le prix ?" href="https://wa.me/233261558351?text=I%20want%20Attieke%20Poulet.%20What%20is%20the%20price?"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <button class="zoom" type="button" data-name="King Bite chicken"><img src="king-bite.jpg" alt="King Bite chicken" data-fr-alt="King Bite au poulet"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="King Bite au poulet">King Bite chicken</h3>
+            <p data-fr="Une bouchée royale au poulet. Commandez un jour avant.">A special royal bite with chicken. Order one day before.</p>
+            <div class="price">50<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want King Bite au Poulet (chicken)" data-wa-fr="Bonjour, je voudrais un King Bite au Poulet" href="https://wa.me/233261558351?text=I%20want%20King%20Bite%20au%20Poulet%20(chicken)"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <button class="zoom" type="button" data-name="King Bite meat"><img src="king-bite.jpg" alt="King Bite meat" data-fr-alt="King Bite à la viande"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="King Bite à la viande">King Bite meat</h3>
+            <p data-fr="Une bouchée royale à la viande. Commandez un jour avant.">A special royal bite with meat. Order one day before.</p>
+            <div class="price">60<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want King Bite a la Viande (meat)" data-wa-fr="Bonjour, je voudrais un King Bite à la Viande" href="https://wa.me/233261558351?text=I%20want%20King%20Bite%20a%20la%20Viande%20(meat)"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <button class="zoom" type="button" data-name="Aloco chicken"><img src="alloco.jpg" alt="Aloco chicken" data-fr-alt="Aloco poulet"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="Aloco poulet">Aloco chicken</h3>
+            <p data-fr="Banane plantain frite, poulet grillé et sauce oignon.">Fried plantain, grilled chicken and onion sauce.</p>
+            <div class="price">60<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want Aloco Chicken" data-wa-fr="Bonjour, je voudrais un Aloco Poulet" href="https://wa.me/233261558351?text=I%20want%20Aloco%20Chicken"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <button class="zoom" type="button" data-name="Garba tuna"><img src="garba-chaud.jpg" alt="Garba tuna" data-fr-alt="Garba thon"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="Garba thon">Garba tuna</h3>
+            <p data-fr="Attiéké, thon frit, oignon et piment.">Attiéké, fried tuna, onion and pepper.</p>
+            <div class="price">50<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want Garba Tuna" data-wa-fr="Bonjour, je voudrais un Garba Thon" href="https://wa.me/233261558351?text=I%20want%20Garba%20Tuna"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="no-photo" data-fr="Photo bientôt disponible">Photo coming soon</div>
+          <div class="card-body">
+            <h3 class="display" data-fr="Sauce graine riz">Sauce graine rice</h3>
+            <p data-fr="Sauce graine onctueuse, riz et viande.">Rich palm nut soup, rice and meat.</p>
+            <div class="price">65<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want Sauce Graine Rice" data-wa-fr="Bonjour, je voudrais une Sauce Graine avec riz" href="https://wa.me/233261558351?text=I%20want%20Sauce%20Graine%20Rice"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <h2 class="display" data-fr="Galerie">Gallery</h2>
+      <div class="gallery">
+        <button class="zoom" type="button" data-name="Abidjan Food Services"><img src="pic1.jpg" alt="Abidjan Food Services photo" data-fr-alt="Photo Abidjan Food Services"></button>
+        <button class="zoom" type="button" data-name="Abidjan Food Services"><img src="pic2.jpg" alt="Abidjan Food Services photo" data-fr-alt="Photo Abidjan Food Services"></button>
+      </div>
+      <div class="why">
+        <h2 class="display" data-fr="Pourquoi nous ?" data-en="Why us?">Why us?</h2>
+        <ul>
+          <li data-fr="Toujours frais" data-en="Always fresh">Always fresh</li>
+          <li data-fr="Livraison rapide, 30 à 60 min" data-en="Fast delivery, 30 to 60 mins">Fast delivery, 30 to 60 mins</li>
+          <li data-fr="Prix juste" data-en="Fair price">Fair price</li>
+          <li data-fr="Privé et sûr" data-en="Private and safe">Private and safe</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <svg class="roundel" viewBox="0 0 800 800" aria-hidden="true"><use href="#wax"></use></svg>
+    <div class="wrap">
+      <div>
+        <h2 class="display" data-fr="Nous trouver" data-en="Find us">Find us</h2>
+        <dl>
+          <div><dt data-fr="Adresse" data-en="Address">Address</dt><dd>Turkey Republic,<br>Alhadji Chantan Market, Accra</dd></div>
+          <div><dt data-fr="Horaires" data-en="Hours">Hours</dt><dd data-fr="Lundi à dimanche, 8h à 22h" data-en="Monday to Sunday, 8am to 10pm">Monday to Sunday, 8am to 10pm</dd></div>
+          <div><dt data-fr="Téléphone" data-en="Phone">Phone</dt><dd><a href="tel:+233261558351">0261558351</a><br><a href="tel:+233547214758">0547214758</a></dd></div>
+        </dl>
+      </div>
+      <div class="review" id="review">
+        <h2 class="display" data-fr="Vous avez aimé ?" data-en="Enjoyed your meal?">Enjoyed your meal?</h2>
+        <p data-fr="Merci de soutenir Abidjan Food Services. Laissez-nous un avis sur Google." data-en="Thank you for supporting Abidjan Food Services. Please kindly review us on Google.">Thank you for supporting Abidjan Food Services. Please kindly review us on Google.</p>
+        <a class="btn btn-mango google-review" href="#" target="_blank" rel="noopener" data-fr="⭐ Laisser un avis sur Google" data-en="⭐ Review us on Google">⭐ Review us on Google</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><div class="wrap"><p>© 2026 Abidjan Food Services</p><p data-fr="Abidjan. Livré." data-en="Abidjan. Delivered.">Abidjan. Delivered.</p><a class="google-review" href="#" target="_blank" rel="noopener">⭐ Review us on Google</a></div></footer>
+
+<div class="bar" id="bar">
+  <a class="btn btn-mango" data-wa="Hello Abidjan Food Services! I want to order" data-wa-fr="Bonjour Abidjan Food Services ! Je voudrais commander" href="https://wa.me/233261558351?text=Hello%20Abidjan%20Food%20Services!%20I%20want%20to%20order"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander" data-en="Order now">Order now</span></a>
+  <a class="btn btn-line" href="tel:+233261558351" data-fr="Appeler" data-en="Call">Call</a>
+</div>
+
+<dialog id="zoom" aria-labelledby="zoomName">
+  <img id="zoomImg" src="pic3.jpg" alt="Enlarged food photograph">
+  <div class="zoom-foot"><p id="zoomName"></p><button class="x" type="button" data-close="" aria-label="Close / Fermer"><svg viewBox="0 0 18 18" aria-hidden="true"><use href="#close"></use></svg></button></div>
+</dialog>
+
+<dialog id="reg" aria-labelledby="regTitle">
+  <div class="reg-head"><h2 class="display" id="regTitle" data-fr="Inscription client" data-en="Register as a customer">Register as a customer</h2><button class="x" type="button" data-close="" aria-label="Close / Fermer"><svg viewBox="0 0 18 18" aria-hidden="true"><use href="#close"></use></svg></button></div>
+  <form id="regForm" novalidate="">
+    <p data-fr="Créez un compte pour commander plus vite." data-en="Create an account to order faster.">Create an account to order faster.</p>
+    <div class="field"><label for="name" data-fr="Nom complet" data-en="Full name">Full name</label><input id="name" type="text" autocomplete="name" required aria-describedby="name-e"><span class="err" id="name-e"></span></div>
+    <div class="field"><label for="phone" data-fr="Téléphone" data-en="Phone">Phone</label><input id="phone" type="tel" autocomplete="tel" placeholder="0261558351" required aria-describedby="phone-e"><span class="err" id="phone-e"></span></div>
+    <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@email.com" required aria-describedby="email-e"><span class="err" id="email-e"></span></div>
+    <button class="btn" type="submit" data-fr="Créer un compte" data-en="Create account">Create account</button>
+    <p class="fine" data-fr="En vous inscrivant, vous acceptez notre politique de confidentialité." data-en="By registering, you agree to our Privacy Policy.">By registering, you agree to our Privacy Policy.</p>
+  </form>
+  <div id="regDone" hidden="" tabindex="-1" aria-live="polite">
+    <p data-fr="Dernière étape : envoyez-nous votre nom, téléphone et email sur WhatsApp pour terminer votre inscription." data-en="One last step: send us your name, phone and email on WhatsApp to finish registering.">One last step: send us your name, phone and email on WhatsApp to finish registering.</p>
+    <a class="btn" id="regSend" target="_blank" rel="noopener" hidden><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Envoyer sur WhatsApp" data-en="Send on WhatsApp">Send on WhatsApp</span></a>
+  </div>
+</dialog>
+
+<script>
+const GOOGLE_REVIEW_URL = "GOOGLE_REVIEW_LINK_HERE";
+const $ = id => document.getElementById(id);
+const all = selector => document.querySelectorAll(selector);
+const WA = 'https://wa.me/233261558351?text=';
+const WA_NUMBER = '233261558351';
+let lang = 'en';
+
+function t(en, fr) { return lang === 'fr' ? fr : en; }
+
+/* Language */
+all('[data-fr]').forEach(el => { el.dataset.en = el.textContent; });
+all('[data-fr-alt]').forEach(el => { el.dataset.enAlt = el.alt; });
+function setLang(language) {
+  lang = language;
+  document.documentElement.lang = language;
+  all('[data-fr]').forEach(el => {
+    el.textContent = language === 'fr' ? el.dataset.fr : el.dataset.en;
+  });
+  all('[data-fr-alt]').forEach(el => {
+    el.alt = language === 'fr' ? el.dataset.frAlt : el.dataset.enAlt;
+  });
+  all('[data-wa]').forEach(el => {
+    el.href = WA + encodeURIComponent(language === 'fr' ? el.dataset.waFr : el.dataset.wa);
+  });
+  all('[data-lang]').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.lang === language));
+  });
+  try { localStorage.setItem('lang', language); } catch (error) {}
+  showStatus();
+  clearErrors();
+}
+all('[data-lang]').forEach(button => {
+  button.addEventListener('click', () => setLang(button.dataset.lang));
+});
+
+/* Google review buttons share the one configured URL. */
+all('.google-review').forEach(button => {
+  button.href = GOOGLE_REVIEW_URL;
+  button.addEventListener('click', event => {
+    if (GOOGLE_REVIEW_URL === 'GOOGLE_REVIEW_LINK_HERE') {
+      event.preventDefault();
+      alert('The Google review link has not been configured yet.');
+    }
+  });
+});
+
+/* Accra is UTC all year. */
+function showStatus() {
+  const hour = new Date().getUTCHours();
+  const open = hour >= 8 && hour < 22;
+  $('status').dataset.open = String(open);
+  $('status').textContent = open
+    ? t('Open now, until 10pm', 'Ouvert maintenant, jusqu’à 22h')
+    : t('Closed now, opens at 8am', 'Fermé, ouvre à 8h');
+}
+showStatus();
+setInterval(showStatus, 60000);
+
+/* Dialogs */
+all('[data-close]').forEach(button => {
+  button.addEventListener('click', () => button.closest('dialog').close());
+});
+all('dialog').forEach(dialog => {
+  let backdropPointer = false;
+  dialog.addEventListener('pointerdown', event => {
+    backdropPointer = event.target === dialog;
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog && backdropPointer) dialog.close();
+    backdropPointer = false;
+  });
+});
+
+const cursor = $('blueCursor');
+let cursorWave;
+function moveCursor(event) {
+  if (!cursor || !window.matchMedia('(hover:hover) and (pointer:fine) and (min-width:761px)').matches) return;
+  cursor.style.left = event.clientX + 'px';
+  cursor.style.top = event.clientY + 'px';
+}
+function showWave(event) {
+  if (!window.matchMedia('(hover:hover) and (pointer:fine) and (min-width:761px)').matches) return;
+  if (!cursorWave) {
+    cursorWave = document.createElement('span');
+    cursorWave.className = 'cursor-wave';
+    cursorWave.setAttribute('aria-hidden', 'true');
+  }
+  const activeDialog = document.querySelector('dialog[open]');
+  (activeDialog || document.body).appendChild(cursorWave);
+  cursorWave.style.left = event.clientX + 'px';
+  cursorWave.style.top = event.clientY + 'px';
+  cursorWave.classList.remove('show');
+  void cursorWave.offsetWidth;
+  cursorWave.classList.add('show');
+}
+document.addEventListener('pointermove', moveCursor, { passive: true });
+document.addEventListener('pointerdown', showWave, { passive: true });
+
+/* Keep custom cursor and wave above modal top layer while a dialog is open. */
+function moveCursorIntoDialog(dialog) {
+  if (!dialog) return;
+  if (cursor && cursor.parentElement !== dialog) dialog.appendChild(cursor);
+  if (cursorWave && cursorWave.parentElement !== dialog) dialog.appendChild(cursorWave);
+}
+function moveCursorBackToBody() {
+  if (cursor && cursor.parentElement !== document.body) document.body.appendChild(cursor);
+  if (cursorWave && cursorWave.parentElement !== document.body) document.body.appendChild(cursorWave);
+}
+all('dialog').forEach(dialog => {
+  dialog.addEventListener('close', moveCursorBackToBody);
+  dialog.addEventListener('cancel', moveCursorBackToBody);
+});
+
+all('.zoom').forEach(button => {
+  button.addEventListener('click', () => {
+    $('zoomImg').src = button.querySelector('img').getAttribute('src');
+    $('zoomImg').alt = button.querySelector('img')?.alt || button.dataset.name || 'Food photograph';
+    $('zoomName').textContent = button.dataset.name || '';
+    moveCursorIntoDialog($('zoom'));
+    $('zoom').showModal();
+  });
+});
+all('[data-register]').forEach(button => {
+  button.addEventListener('click', () => {
+    $('regForm').hidden = false;
+    $('regDone').hidden = true;
+    $('regSend').hidden = true;
+    clearErrors();
+    moveCursorIntoDialog($('reg'));
+    $('reg').showModal();
+  });
+});
+
+/* Register form: only name, phone and email are collected. */
+const fields = ['name', 'phone', 'email'];
+function setErr(id, message) {
+  $(id + '-e').textContent = message;
+  if (message) $(id).setAttribute('aria-invalid', 'true');
+  else $(id).removeAttribute('aria-invalid');
+}
+function clearErrors() { fields.forEach(field => setErr(field, '')); }
+fields.forEach(field => {
+  $(field).addEventListener('input', () => setErr(field, ''));
+});
+
+$('regForm').addEventListener('submit', event => {
+  event.preventDefault();
+  const values = Object.fromEntries(fields.map(field => [field, $(field).value.trim()]));
+  const digits = values.phone.replace(/\D/g, '');
+  setErr('name', values.name.length >= 2 ? '' : t('Enter your full name.', 'Entrez votre nom complet.'));
+  setErr('phone', digits.length >= 9 ? '' : t('Enter a valid phone number.', 'Entrez un numéro de téléphone valide.'));
+  setErr('email', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email) ? '' : t('Enter a valid email address.', 'Entrez une adresse email valide.'));
+
+  const firstInvalid = fields.find(field => $(field + '-e').textContent);
+  if (firstInvalid) {
+    $(firstInvalid).focus();
+    return;
+  }
+
+  const customer = {
+    fullName: values.name,
+    phone: values.phone,
+    email: values.email,
+    registeredAt: new Date().toISOString()
+  };
+  try {
+    const customers = JSON.parse(localStorage.getItem('abidjanFoodCustomers') || '[]');
+    customers.push(customer);
+    localStorage.setItem('abidjanFoodCustomers', JSON.stringify(customers));
+  } catch (error) {
+    $('regDone').querySelector('p').textContent = t(
+      'Your details are valid, but this browser could not save them locally. WhatsApp will open so you can complete registration.',
+      'Vos informations sont valides, mais le navigateur n’a pas pu les enregistrer. WhatsApp va s’ouvrir pour terminer l’inscription.'
+    );
+  }
+
+  const message = 'Hello Abidjan Food, I want to register as a customer. Name: ' +
+    values.name + ' Phone: ' + values.phone + ' Email: ' + values.email;
+  const whatsappUrl = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(message);
+
+  $('regDone').querySelector('p').textContent = t(
+    'Registration details saved successfully. WhatsApp is opening with your message to Abidjan Food.',
+    'Vos informations ont été enregistrées avec succès. WhatsApp s’ouvre avec votre message pour Abidjan Food.'
+  );
+  $('regForm').hidden = true;
+  $('regDone').hidden = false;
+  $('regDone').focus();
+  $('regSend').href = whatsappUrl;
+  $('regSend').hidden = false;
+  window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+  event.target.reset();
+});
+
+/* Phone order bar appears once the first order button has scrolled away. */
+if ('IntersectionObserver' in window && $('heroActions')) {
+  new IntersectionObserver(([entry]) => {
+    $('bar').classList.toggle('on', !entry.isIntersecting && entry.boundingClientRect.top < 0);
+  }).observe($('heroActions'));
+}
+
+let savedLanguage;
+try { savedLanguage = localStorage.getItem('lang'); } catch (error) {}
+setLang(savedLanguage === 'fr' ? 'fr' : 'en');
+</script>
+
+</body>
+</html>
