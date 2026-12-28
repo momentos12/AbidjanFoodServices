@@ -184,10 +184,10 @@ dialog[open]{animation:pop .35s var(--out)}
 .zoom-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;color:var(--white)}
 .zoom-foot p{font-family:var(--display);font-weight:900;font-size:32px;line-height:1;text-transform:uppercase}
 #zoom .x{background:var(--mango);color:var(--ink)}
-#reg{width:min(500px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:10px;background:var(--white);padding:clamp(22px,5vw,36px);overflow:auto}
+#reg,#privacy{width:min(500px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:10px;background:var(--white);padding:clamp(22px,5vw,36px);overflow:auto}
 .reg-head{display:flex;justify-content:space-between;align-items:start;gap:16px}
 .reg-head h2{font-size:clamp(1.8rem,8vw,2.6rem)}
-#reg p{margin-top:10px}
+#reg p,#privacy p{margin-top:10px}
 .field{margin-top:18px}
 .field label{display:block;font-weight:700;margin-bottom:6px}
 .field input{width:100%;height:50px;padding:0 14px;border:2px solid #8C8073;border-radius:8px;background:var(--white)}
@@ -337,15 +337,6 @@ dialog[open]{animation:pop .35s var(--out)}
             <a class="btn btn-mango" data-wa="I want King Bite au Poulet (chicken)" data-wa-fr="Bonjour, je voudrais un King Bite au Poulet" href="https://wa.me/233261558351?text=I%20want%20King%20Bite%20au%20Poulet%20(chicken)"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
           </div>
         </article>
-        <article class="card">
-          <button class="zoom" type="button" data-name="King Bite meat"><img src="king-bite.jpg" alt="King Bite meat" data-fr-alt="King Bite à la viande"></button>
-          <div class="card-body">
-            <h3 class="display" data-fr="King Bite à la viande">King Bite Meat</h3>
-            <p data-fr="Une bouchée royale à la viande. Commandez un jour avant.">A special royal bite with meat. Order one day before.</p>
-            <div class="price">60<small>GHC</small></div>
-            <a class="btn btn-mango" data-wa="I want King Bite a la Viande (meat)" data-wa-fr="Bonjour, je voudrais un King Bite à la Viande" href="https://wa.me/233261558351?text=I%20want%20King%20Bite%20a%20la%20Viande%20(meat)"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
-          </div>
-        </article>
       </div>
     </div>
   </section>
@@ -383,13 +374,13 @@ dialog[open]{animation:pop .35s var(--out)}
       <div class="review" id="review">
         <h2 class="display" data-fr="Vous avez aimé ?" data-en="Enjoyed your meal?">Enjoyed your meal?</h2>
         <p data-fr="Merci de soutenir Abidjan Food Services. Laissez-nous un avis sur Google." data-en="Thank you for supporting Abidjan Food Services. Please kindly review us on Google.">Thank you for supporting Abidjan Food Services. Please kindly review us on Google.</p>
-        <a class="btn btn-mango google-review" href="#" target="_blank" rel="noopener" data-fr="⭐ Laisser un avis sur Google" data-en="⭐ Review us on Google">⭐ Review us on Google</a>
+        <a class="btn btn-mango google-review" href="https://g.page/r/CdPIy1n97yr1EBI/review" target="_blank" rel="noopener noreferrer" data-fr="⭐ Laisser un avis sur Google" data-en="⭐ Review us on Google">⭐ Review us on Google</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="footer"><div class="wrap"><p>© 2026 Abidjan Food Services</p><p data-fr="Abidjan. Livré." data-en="Abidjan. Delivered.">Abidjan. Delivered.</p><a class="google-review" href="#" target="_blank" rel="noopener" data-fr="⭐ Laisser un avis sur Google">⭐ Review us on Google</a></div></footer>
+<footer class="footer"><div class="wrap"><p>© 2026 Abidjan Food Services</p><p data-fr="Abidjan. Livré." data-en="Abidjan. Delivered.">Abidjan. Delivered.</p><a class="google-review" href="https://g.page/r/CdPIy1n97yr1EBI/review" target="_blank" rel="noopener noreferrer" data-fr="⭐ Laisser un avis sur Google">⭐ Review us on Google</a><a href="#privacy" data-privacy data-fr="Politique de confidentialité">Privacy Policy</a></div></footer>
 
 <div class="bar" id="bar">
   <a class="btn btn-mango" data-wa="Hello Abidjan Food Services! I want to order" data-wa-fr="Bonjour Abidjan Food Services ! Je voudrais commander" href="https://wa.me/233261558351?text=Hello%20Abidjan%20Food%20Services!%20I%20want%20to%20order"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander" data-en="Order now">Order now</span></a>
@@ -409,7 +400,7 @@ dialog[open]{animation:pop .35s var(--out)}
     <div class="field"><label for="phone" data-fr="Téléphone" data-en="Phone">Phone</label><input id="phone" type="tel" autocomplete="tel" placeholder="0261558351" required aria-describedby="phone-e"><span class="err" id="phone-e"></span></div>
     <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@email.com" required aria-describedby="email-e"><span class="err" id="email-e"></span></div>
     <button class="btn" type="submit" data-fr="Créer un compte" data-en="Create account">Create account</button>
-    <p class="fine" data-fr="En vous inscrivant, vous acceptez notre politique de confidentialité." data-en="By registering, you agree to our Privacy Policy.">By registering, you agree to our Privacy Policy.</p>
+    <p class="fine"><span data-fr="En vous inscrivant, vous acceptez notre">By registering, you agree to our</span> <a href="#privacy" data-privacy data-fr="politique de confidentialité">Privacy Policy</a>.</p>
   </form>
   <div id="regDone" hidden="" tabindex="-1" aria-live="polite">
     <p data-fr="Dernière étape : envoyez-nous votre nom, téléphone et email sur WhatsApp pour terminer votre inscription." data-en="One last step: send us your name, phone and email on WhatsApp to finish registering.">One last step: send us your name, phone and email on WhatsApp to finish registering.</p>
@@ -417,8 +408,14 @@ dialog[open]{animation:pop .35s var(--out)}
   </div>
 </dialog>
 
+<dialog id="privacy" aria-labelledby="privacyTitle">
+  <div class="reg-head"><h2 class="display" id="privacyTitle" data-fr="Politique de confidentialité">Privacy Policy</h2><button class="x" type="button" data-close="" aria-label="Close / Fermer"><svg viewBox="0 0 18 18" aria-hidden="true"><use href="#close"></use></svg></button></div>
+  <p data-fr="Abidjan Food Services collecte votre nom, votre numéro de téléphone et les détails de votre commande (ainsi que votre email si vous vous inscrivez), uniquement pour traiter vos commandes et vous contacter à leur sujet via WhatsApp.">Abidjan Food Services collects your name, phone number and order details (and your email if you register) only to process your orders and to contact you about them via WhatsApp.</p>
+  <p data-fr="Vos informations ne sont pas vendues.">Your information is not sold.</p>
+  <p><span data-fr="Pour corriger ou supprimer vos informations, contactez-nous sur">To correct or delete your information, contact us on</span> <a data-wa="Hello Abidjan Food Services, I have a question about my personal information." data-wa-fr="Bonjour Abidjan Food Services, j’ai une question sur mes informations personnelles." href="https://wa.me/233261558351" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p>
+</dialog>
+
 <script>
-const GOOGLE_REVIEW_URL = "GOOGLE_REVIEW_LINK_HERE";
 const $ = id => document.getElementById(id);
 const all = selector => document.querySelectorAll(selector);
 const WA = 'https://wa.me/233261558351?text=';
@@ -451,17 +448,6 @@ function setLang(language) {
 }
 all('[data-lang]').forEach(button => {
   button.addEventListener('click', () => setLang(button.dataset.lang));
-});
-
-/* Google review buttons share the one configured URL. */
-all('.google-review').forEach(button => {
-  button.href = GOOGLE_REVIEW_URL;
-  button.addEventListener('click', event => {
-    if (GOOGLE_REVIEW_URL === 'GOOGLE_REVIEW_LINK_HERE') {
-      event.preventDefault();
-      alert('The Google review link has not been configured yet.');
-    }
-  });
 });
 
 /* Accra is UTC all year. */
@@ -524,8 +510,9 @@ function moveCursorIntoDialog(dialog) {
   if (cursorWave && cursorWave.parentElement !== dialog) dialog.appendChild(cursorWave);
 }
 function moveCursorBackToBody() {
-  if (cursor && cursor.parentElement !== document.body) document.body.appendChild(cursor);
-  if (cursorWave && cursorWave.parentElement !== document.body) document.body.appendChild(cursorWave);
+  const host = document.querySelector('dialog[open]') || document.body;
+  if (cursor && cursor.parentElement !== host) host.appendChild(cursor);
+  if (cursorWave && cursorWave.parentElement !== host) host.appendChild(cursorWave);
 }
 all('dialog').forEach(dialog => {
   dialog.addEventListener('close', moveCursorBackToBody);
@@ -539,6 +526,13 @@ all('.zoom').forEach(button => {
     $('zoomName').textContent = button.closest('.card')?.querySelector('h3').textContent || button.dataset.name || '';
     moveCursorIntoDialog($('zoom'));
     $('zoom').showModal();
+  });
+});
+all('[data-privacy]').forEach(link => {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    moveCursorIntoDialog($('privacy'));
+    $('privacy').showModal();
   });
 });
 all('[data-register]').forEach(button => {
