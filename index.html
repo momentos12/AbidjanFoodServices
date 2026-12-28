@@ -3,12 +3,12 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abidjan Food Services: Real Abidjan Taste in Accra</title>
-<meta name="description" content="Attiéké, tilapia, garba, aloco and King Bite wraps, delivered in Accra in 30 to 60 minutes. Open every day, 8am to 10pm. Order on WhatsApp.">
+<meta name="description" content="Attiéké, tilapia, garba, alloco and King Bite wraps, delivered in Accra in 30 to 60 minutes. Open every day, 8am to 10pm. Order on WhatsApp.">
 <meta name="theme-color" content="#F8A41B">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Abidjan Food Services">
 <meta property="og:description" content="Abidjan. Delivered. Ivorian food in Accra, ordered on WhatsApp.">
-<meta property="og:image" content="https://polite-fudge-abd839.netlify.app/pic3.jpg">
+<meta property="og:image" content="https://polite-fudge-abd839.netlify.app/attieke-poisson.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F8A41B'/%3E%3Cpath d='M6 21a10 10 0 0 1 20 0zM5 23h22v2.5H5zM14 8.500a2 2 0 1 1 4 0 2 2 0 0 1-4 0z' fill='%2317110B'/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:"Sofia Sans";src:url(fonts/sofia-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
@@ -72,6 +72,7 @@ h2.display{font-size:clamp(2.1rem,6vw,4rem)}
 .lang button:focus-visible{outline-offset:-5px}
 .header .btn{min-height:42px;padding:8px 16px}
 @media(max-width:860px){
+  html{scroll-padding-top:116px}
   .header .wrap{height:auto;min-height:var(--header);padding-block:10px;flex-wrap:wrap;row-gap:4px}
   .nav{display:flex;order:5;width:100%;gap:clamp(16px,5vw,28px);overflow-x:auto;white-space:nowrap;padding:0 0 4px}
   .nav a{padding-block:7px}
@@ -199,6 +200,10 @@ dialog[open]{animation:pop .35s var(--out)}
 #reg .fine{font-size:15px;color:var(--ink-soft);margin-top:14px}
 [hidden]{display:none!important}
 
+/* Fade-in on scroll. The classes are added by JavaScript only, so content stays visible without it. */
+.reveal{opacity:0;transform:translateY(24px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .6s ease-out,transform .6s ease-out}
+
 @media(prefers-reduced-motion:no-preference){
   .hero h1 span{animation:rise .8s var(--out) backwards}
   .hero h1 span+span{animation-delay:.08s}
@@ -209,7 +214,7 @@ dialog[open]{animation:pop .35s var(--out)}
 
 </style>
 </head>
-<body class="custom-cursor">
+<body>
 <div id="blueCursor" aria-hidden="true"></div>
 
 <!--
@@ -269,13 +274,13 @@ dialog[open]{animation:pop .35s var(--out)}
           <a class="btn btn-line" href="#menu" data-fr="Voir le menu" data-en="See the menu">See the menu</a>
         </div>
         <ul class="facts">
-          <li><span class="status" id="status" data-fr="Ouvert tous les jours, 8h à 22h" data-en="Open every day, 8am to 10pm" data-open="false">Closed now, opens at 8am</span></li>
+          <li><span class="status" id="status" data-fr="Ouvert tous les jours, 8h à 22h" data-en="Open every day, 8am to 10pm" data-open="false">Open every day, 8am to 10pm</span></li>
           <li data-fr="Livraison à Accra en 30 à 60 min" data-en="Delivery in Accra in 30 to 60 mins">Delivery in Accra in 30 to 60 mins</li>
         </ul>
       </div>
       <div class="plate">
-        <img src="pic3.jpg" alt="Grilled tilapia with attiéké" data-fr-alt="Tilapia grillé et attiéké" fetchpriority="high">
-        <a class="tag" href="#tilapia">Tilapia attiéké<b>70 GHC</b></a>
+        <img src="attieke-poisson.jpg" alt="Grilled tilapia with attiéké" data-fr-alt="Tilapia grillé et attiéké" fetchpriority="high">
+        <a class="tag" href="#tilapia">Attiéké Tilapia<b>70 GHC</b></a>
       </div>
     </div>
   </section>
@@ -287,37 +292,46 @@ dialog[open]{animation:pop .35s var(--out)}
         <p data-fr="Touchez une photo pour l'agrandir.">Tap any photo to make it bigger.</p>
       </div>
       <div class="cards">
-        <article class="card" id="tilapia">
-          <button class="zoom" type="button" data-name="Tilapia attiéké"><img src="pic3.jpg" alt="Tilapia attiéké" data-fr-alt="Tilapia attiéké"></button>
+        <article class="card">
+          <button class="zoom" type="button" data-name="Alloco Chicken"><img src="attieke-poulet.jpg" alt="Alloco Chicken" data-fr-alt="Alloco Poulet"></button>
           <div class="card-body">
-            <h3 class="display" data-fr="Tilapia attiéké">Tilapia attiéké</h3>
+            <h3 class="display" data-fr="Alloco Poulet">Alloco Chicken</h3>
+            <p data-fr="Banane plantain frite, poulet grillé et sauce oignon.">Fried plantain, grilled chicken and onion sauce.</p>
+            <div class="price">60<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want Aloco Chicken" data-wa-fr="Bonjour, je voudrais un Aloco Poulet" href="https://wa.me/233261558351?text=I%20want%20Aloco%20Chicken"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <button class="zoom" type="button" data-name="Attiéké-Poisson"><img src="pic1.jpg" alt="Attiéké-Poisson" data-fr-alt="Attiéké-Poisson"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="Attiéké-Poisson">Attiéké-Poisson</h3>
+            <p data-fr="Attiéké, poisson frit et salade.">Attiéké, fried fish and salad.</p>
+            <div class="price">65<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want Attieke Poisson Frit" data-wa-fr="Bonjour, je voudrais un Attiéké Poisson Frit" href="https://wa.me/233261558351?text=I%20want%20Attieke%20Poisson%20Frit"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+          </div>
+        </article>
+        <article class="card" id="tilapia">
+          <button class="zoom" type="button" data-name="Attiéké Tilapia"><img src="attieke-poisson.jpg" alt="Attiéké Tilapia" data-fr-alt="Attiéké Tilapia"></button>
+          <div class="card-body">
+            <h3 class="display" data-fr="Attiéké Tilapia">Attiéké Tilapia</h3>
             <p data-fr="Tilapia grillé, attiéké, salade et sauce piment.">Grilled tilapia, attiéké, salad and pepper sauce.</p>
             <div class="price">70<small>GHC</small></div>
             <a class="btn btn-mango" data-wa="I want Tilapia Attieke" data-wa-fr="Bonjour, je voudrais un Tilapia Attiéké" href="https://wa.me/233261558351?text=I%20want%20Tilapia%20Attieke"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
-          <button class="zoom" type="button" data-name="Attiéké poisson frit"><img src="attieke-poisson.jpg" alt="Attiéké poisson frit" data-fr-alt="Attiéké poisson frit"></button>
+          <button class="zoom" type="button" data-name="Garba Chaud"><img src="garba-chaud.jpg" alt="Garba Chaud" data-fr-alt="Garba Chaud"></button>
           <div class="card-body">
-            <h3 class="display" data-fr="Attiéké poisson frit">Attiéké poisson frit</h3>
-            <p data-fr="Attiéké, poisson frit et salade.">Attiéké, fried fish and salad.</p>
-            <div class="price">65<small>GHC</small></div>
-            <a class="btn btn-mango" data-wa="I want Attieke Poisson Frit" data-wa-fr="Bonjour, je voudrais un Attiéké Poisson Frit" href="https://wa.me/233261558351?text=I%20want%20Attieke%20Poisson%20Frit"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
-          </div>
-        </article>
-        <article class="card">
-          <button class="zoom" type="button" data-name="Attiéké poulet"><img src="attieke-poulet.jpg" alt="Attiéké poulet" data-fr-alt="Attiéké poulet"></button>
-          <div class="card-body">
-            <h3 class="display" data-fr="Attiéké poulet">Attiéké poulet</h3>
-            <p data-fr="Attiéké au poulet.">Attiéké with chicken.</p>
-            <div class="price" data-fr="Prix sur WhatsApp">Price on WhatsApp</div>
-            <a class="btn btn-mango" data-wa="I want Attieke Poulet. What is the price?" data-wa-fr="Bonjour, je voudrais un Attiéké Poulet. Quel est le prix ?" href="https://wa.me/233261558351?text=I%20want%20Attieke%20Poulet.%20What%20is%20the%20price?"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
+            <h3 class="display" data-fr="Garba Chaud">Garba Chaud</h3>
+            <p data-fr="Attiéké, thon frit, oignon et piment.">Attiéké, fried tuna, onion and pepper.</p>
+            <div class="price">50<small>GHC</small></div>
+            <a class="btn btn-mango" data-wa="I want Garba Tuna" data-wa-fr="Bonjour, je voudrais un Garba Thon" href="https://wa.me/233261558351?text=I%20want%20Garba%20Tuna"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
           </div>
         </article>
         <article class="card">
           <button class="zoom" type="button" data-name="King Bite chicken"><img src="king-bite.jpg" alt="King Bite chicken" data-fr-alt="King Bite au poulet"></button>
           <div class="card-body">
-            <h3 class="display" data-fr="King Bite au poulet">King Bite chicken</h3>
+            <h3 class="display" data-fr="King Bite au poulet">King Bite Chicken</h3>
             <p data-fr="Une bouchée royale au poulet. Commandez un jour avant.">A special royal bite with chicken. Order one day before.</p>
             <div class="price">50<small>GHC</small></div>
             <a class="btn btn-mango" data-wa="I want King Bite au Poulet (chicken)" data-wa-fr="Bonjour, je voudrais un King Bite au Poulet" href="https://wa.me/233261558351?text=I%20want%20King%20Bite%20au%20Poulet%20(chicken)"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
@@ -326,37 +340,10 @@ dialog[open]{animation:pop .35s var(--out)}
         <article class="card">
           <button class="zoom" type="button" data-name="King Bite meat"><img src="king-bite.jpg" alt="King Bite meat" data-fr-alt="King Bite à la viande"></button>
           <div class="card-body">
-            <h3 class="display" data-fr="King Bite à la viande">King Bite meat</h3>
+            <h3 class="display" data-fr="King Bite à la viande">King Bite Meat</h3>
             <p data-fr="Une bouchée royale à la viande. Commandez un jour avant.">A special royal bite with meat. Order one day before.</p>
             <div class="price">60<small>GHC</small></div>
             <a class="btn btn-mango" data-wa="I want King Bite a la Viande (meat)" data-wa-fr="Bonjour, je voudrais un King Bite à la Viande" href="https://wa.me/233261558351?text=I%20want%20King%20Bite%20a%20la%20Viande%20(meat)"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
-          </div>
-        </article>
-        <article class="card">
-          <button class="zoom" type="button" data-name="Aloco chicken"><img src="alloco.jpg" alt="Aloco chicken" data-fr-alt="Aloco poulet"></button>
-          <div class="card-body">
-            <h3 class="display" data-fr="Aloco poulet">Aloco chicken</h3>
-            <p data-fr="Banane plantain frite, poulet grillé et sauce oignon.">Fried plantain, grilled chicken and onion sauce.</p>
-            <div class="price">60<small>GHC</small></div>
-            <a class="btn btn-mango" data-wa="I want Aloco Chicken" data-wa-fr="Bonjour, je voudrais un Aloco Poulet" href="https://wa.me/233261558351?text=I%20want%20Aloco%20Chicken"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
-          </div>
-        </article>
-        <article class="card">
-          <button class="zoom" type="button" data-name="Garba tuna"><img src="garba-chaud.jpg" alt="Garba tuna" data-fr-alt="Garba thon"></button>
-          <div class="card-body">
-            <h3 class="display" data-fr="Garba thon">Garba tuna</h3>
-            <p data-fr="Attiéké, thon frit, oignon et piment.">Attiéké, fried tuna, onion and pepper.</p>
-            <div class="price">50<small>GHC</small></div>
-            <a class="btn btn-mango" data-wa="I want Garba Tuna" data-wa-fr="Bonjour, je voudrais un Garba Thon" href="https://wa.me/233261558351?text=I%20want%20Garba%20Tuna"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
-          </div>
-        </article>
-        <article class="card">
-          <div class="no-photo" data-fr="Photo bientôt disponible">Photo coming soon</div>
-          <div class="card-body">
-            <h3 class="display" data-fr="Sauce graine riz">Sauce graine rice</h3>
-            <p data-fr="Sauce graine onctueuse, riz et viande.">Rich palm nut soup, rice and meat.</p>
-            <div class="price">65<small>GHC</small></div>
-            <a class="btn btn-mango" data-wa="I want Sauce Graine Rice" data-wa-fr="Bonjour, je voudrais une Sauce Graine avec riz" href="https://wa.me/233261558351?text=I%20want%20Sauce%20Graine%20Rice"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander sur WhatsApp">Order on WhatsApp</span></a>
           </div>
         </article>
       </div>
@@ -367,7 +354,7 @@ dialog[open]{animation:pop .35s var(--out)}
     <div class="wrap">
       <h2 class="display" data-fr="Galerie">Gallery</h2>
       <div class="gallery">
-        <button class="zoom" type="button" data-name="Abidjan Food Services"><img src="pic1.jpg" alt="Abidjan Food Services photo" data-fr-alt="Photo Abidjan Food Services"></button>
+        <button class="zoom" type="button" data-name="Attiéké-Poisson"><img src="pic1.jpg" alt="Attiéké-Poisson" data-fr-alt="Attiéké-Poisson"></button>
         <button class="zoom" type="button" data-name="Abidjan Food Services"><img src="pic2.jpg" alt="Abidjan Food Services photo" data-fr-alt="Photo Abidjan Food Services"></button>
       </div>
       <div class="why">
@@ -402,7 +389,7 @@ dialog[open]{animation:pop .35s var(--out)}
   </section>
 </main>
 
-<footer class="footer"><div class="wrap"><p>© 2026 Abidjan Food Services</p><p data-fr="Abidjan. Livré." data-en="Abidjan. Delivered.">Abidjan. Delivered.</p><a class="google-review" href="#" target="_blank" rel="noopener">⭐ Review us on Google</a></div></footer>
+<footer class="footer"><div class="wrap"><p>© 2026 Abidjan Food Services</p><p data-fr="Abidjan. Livré." data-en="Abidjan. Delivered.">Abidjan. Delivered.</p><a class="google-review" href="#" target="_blank" rel="noopener" data-fr="⭐ Laisser un avis sur Google">⭐ Review us on Google</a></div></footer>
 
 <div class="bar" id="bar">
   <a class="btn btn-mango" data-wa="Hello Abidjan Food Services! I want to order" data-wa-fr="Bonjour Abidjan Food Services ! Je voudrais commander" href="https://wa.me/233261558351?text=Hello%20Abidjan%20Food%20Services!%20I%20want%20to%20order"><svg aria-hidden="true"><use href="#wa"></use></svg><span data-fr="Commander" data-en="Order now">Order now</span></a>
@@ -410,7 +397,7 @@ dialog[open]{animation:pop .35s var(--out)}
 </div>
 
 <dialog id="zoom" aria-labelledby="zoomName">
-  <img id="zoomImg" src="pic3.jpg" alt="Enlarged food photograph">
+  <img id="zoomImg" src="attieke-poisson.jpg" alt="Enlarged food photograph">
   <div class="zoom-foot"><p id="zoomName"></p><button class="x" type="button" data-close="" aria-label="Close / Fermer"><svg viewBox="0 0 18 18" aria-hidden="true"><use href="#close"></use></svg></button></div>
 </dialog>
 
@@ -505,6 +492,7 @@ all('dialog').forEach(dialog => {
 });
 
 const cursor = $('blueCursor');
+document.addEventListener('pointermove', () => document.body.classList.add('custom-cursor'), { once: true, passive: true });
 let cursorWave;
 function moveCursor(event) {
   if (!cursor || !window.matchMedia('(hover:hover) and (pointer:fine) and (min-width:761px)').matches) return;
@@ -548,7 +536,7 @@ all('.zoom').forEach(button => {
   button.addEventListener('click', () => {
     $('zoomImg').src = button.querySelector('img').getAttribute('src');
     $('zoomImg').alt = button.querySelector('img')?.alt || button.dataset.name || 'Food photograph';
-    $('zoomName').textContent = button.dataset.name || '';
+    $('zoomName').textContent = button.closest('.card')?.querySelector('h3').textContent || button.dataset.name || '';
     moveCursorIntoDialog($('zoom'));
     $('zoom').showModal();
   });
@@ -596,25 +584,22 @@ $('regForm').addEventListener('submit', event => {
     email: values.email,
     registeredAt: new Date().toISOString()
   };
+  let saved = true;
   try {
     const customers = JSON.parse(localStorage.getItem('abidjanFoodCustomers') || '[]');
     customers.push(customer);
     localStorage.setItem('abidjanFoodCustomers', JSON.stringify(customers));
   } catch (error) {
-    $('regDone').querySelector('p').textContent = t(
-      'Your details are valid, but this browser could not save them locally. WhatsApp will open so you can complete registration.',
-      'Vos informations sont valides, mais le navigateur n’a pas pu les enregistrer. WhatsApp va s’ouvrir pour terminer l’inscription.'
-    );
+    saved = false;
   }
 
   const message = 'Hello Abidjan Food, I want to register as a customer. Name: ' +
     values.name + ' Phone: ' + values.phone + ' Email: ' + values.email;
   const whatsappUrl = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(message);
 
-  $('regDone').querySelector('p').textContent = t(
-    'Registration details saved successfully. WhatsApp is opening with your message to Abidjan Food.',
-    'Vos informations ont été enregistrées avec succès. WhatsApp s’ouvre avec votre message pour Abidjan Food.'
-  );
+  $('regDone').querySelector('p').textContent = saved
+    ? t('Last step: press send in WhatsApp to finish registering.', 'Dernière étape : appuyez sur envoyer dans WhatsApp pour terminer votre inscription.')
+    : t('This browser could not save your details. Press send in WhatsApp to finish registering.', 'Ce navigateur n’a pas pu enregistrer vos informations. Appuyez sur envoyer dans WhatsApp pour terminer votre inscription.');
   $('regForm').hidden = true;
   $('regDone').hidden = false;
   $('regDone').focus();
@@ -634,6 +619,49 @@ if ('IntersectionObserver' in window && $('heroActions')) {
 let savedLanguage;
 try { savedLanguage = localStorage.getItem('lang'); } catch (error) {}
 setLang(savedLanguage === 'fr' ? 'fr' : 'en');
+</script>
+
+<script>
+/* Fade-in on scroll, once per element. A card fades as one unit: photo and text together. */
+(function () {
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  function show(el) {
+    var img = el.querySelector('img');
+    var started = false;
+    function start() {
+      if (started) return;
+      started = true;
+      el.classList.add('in');
+      setTimeout(function () { el.classList.remove('reveal', 'in'); }, 700);
+    }
+    /* Wait for the photo so the fade is not over before it appears (1.5s at most). */
+    if (!img || img.complete) return start();
+    img.addEventListener('load', start);
+    img.addEventListener('error', start);
+    setTimeout(start, 1500);
+  }
+
+  function watch(selector, bottomOffset) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting && entry.boundingClientRect.bottom > 0) return;
+        observer.unobserve(entry.target);
+        show(entry.target);
+      });
+    }, { rootMargin: '0px 0px -' + bottomOffset + 'px 0px' });
+    document.querySelectorAll(selector).forEach(function (el) {
+      /* The banner only fades if it starts below the screen. */
+      if (el.classList.contains('plate') && el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  }
+
+  /* Photos start once 120px is on screen; text starts a little sooner. */
+  watch('.plate, .card, .gallery .zoom', 120);
+  watch('.menu-head, .about h2, .why ul, .visit h2:not(.review h2), .visit dl, .review, .footer .wrap', 24);
+})();
 </script>
 
 </body>
